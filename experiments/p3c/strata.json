@@ -1,0 +1,1096 @@
+{
+  "within_seed_within_cell_rank": {
+    "entropy": {
+      "seed_values": [
+        -0.17500000000000002,
+        0.07500000000000001,
+        0.42500000000000004,
+        0.5125000000000001,
+        0.2625,
+        -0.11250000000000002,
+        0.11250000000000002,
+        -0.4875000000000001
+      ],
+      "mean": 0.0765625,
+      "positive_seeds": 5,
+      "undefined_seeds": 0,
+      "interval95": [
+        -0.19972434009396559,
+        0.3528493400939656
+      ]
+    },
+    "batch_variance": {
+      "seed_values": [
+        0.17500000000000002,
+        0.275,
+        0.55,
+        0.5875000000000001,
+        0.2625,
+        -0.0625,
+        0.275,
+        -0.6000000000000001
+      ],
+      "mean": 0.18281250000000004,
+      "positive_seeds": 6,
+      "undefined_seeds": 0,
+      "interval95": [
+        -0.13237965811024777,
+        0.49800465811024786
+      ]
+    },
+    "predictive_kl": {
+      "seed_values": [
+        0.037500000000000006,
+        0.28750000000000003,
+        0.6000000000000001,
+        0.125,
+        0.1875,
+        -0.525,
+        0.4375000000000001,
+        -0.3375
+      ],
+      "mean": 0.10156250000000004,
+      "positive_seeds": 6,
+      "undefined_seeds": 0,
+      "interval95": [
+        -0.21335730569087935,
+        0.41648230569087946
+      ]
+    },
+    "update_gap_sq": {
+      "seed_values": [
+        0.9375000000000001,
+        0.8875000000000001,
+        0.8375000000000001,
+        0.7625000000000001,
+        0.7625000000000001,
+        0.8250000000000001,
+        0.6625,
+        0.9375000000000001
+      ],
+      "mean": 0.8265625000000001,
+      "positive_seeds": 8,
+      "undefined_seeds": 0,
+      "interval95": [
+        0.7468899638480875,
+        0.9062350361519127
+      ]
+    }
+  },
+  "within_seed_pooled": {
+    "entropy": {
+      "seed_values": [
+        0.00673076923076923,
+        -0.05897435897435897,
+        -0.10228937728937726,
+        -0.011675824175824174,
+        0.09665750915750915,
+        -0.1698260073260073,
+        -0.17541208791208787,
+        -0.3717490842490842
+      ],
+      "mean": -0.09831730769230768,
+      "positive_seeds": 2,
+      "undefined_seeds": 0,
+      "interval95": [
+        -0.21820178547423702,
+        0.021567170089621654
+      ]
+    },
+    "batch_variance": {
+      "seed_values": [
+        0.49423076923076914,
+        0.5535256410256411,
+        0.45357142857142857,
+        0.34757326007326,
+        0.36927655677655674,
+        0.35970695970695965,
+        0.3392857142857142,
+        0.4287087912087912
+      ],
+      "mean": 0.4182348901098901,
+      "positive_seeds": 8,
+      "undefined_seeds": 0,
+      "interval95": [
+        0.3531035406466857,
+        0.48336623957309455
+      ]
+    },
+    "predictive_kl": {
+      "seed_values": [
+        0.21822344322344317,
+        0.7269688644688644,
+        0.5937271062271062,
+        0.07811355311355311,
+        0.5221611721611721,
+        0.2521520146520146,
+        0.5438644688644688,
+        0.289514652014652
+      ],
+      "mean": 0.40309065934065935,
+      "positive_seeds": 8,
+      "undefined_seeds": 0,
+      "interval95": [
+        0.21596321391105996,
+        0.5902181047702587
+      ]
+    },
+    "update_gap_sq": {
+      "seed_values": [
+        0.8758699633699633,
+        0.9334249084249084,
+        0.8401556776556777,
+        0.5929945054945054,
+        0.754120879120879,
+        0.7823717948717949,
+        0.802106227106227,
+        0.9027930402930402
+      ],
+      "mean": 0.8104796245421245,
+      "positive_seeds": 8,
+      "undefined_seeds": 0,
+      "interval95": [
+        0.721032572653033,
+        0.899926676431216
+      ]
+    }
+  },
+  "cells": [
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 0,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 0,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 1,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0,
+      "axis": 1,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 0,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 0,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 1,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "equal",
+      "radius": 2,
+      "axis": 1,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 0,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 0,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 1,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0,
+      "axis": 1,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": 0.04761904761904763,
+        "batch_variance": 0.04761904761904763,
+        "predictive_kl": 0.2142857142857143,
+        "update_gap_sq": 0.9285714285714287
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": 0.04761904761904763,
+        "batch_variance": 0.04761904761904763,
+        "predictive_kl": -0.1666666666666667,
+        "update_gap_sq": 0.9285714285714287
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": -0.04761904761904763,
+        "batch_variance": -0.04761904761904763,
+        "predictive_kl": -0.19047619047619052,
+        "update_gap_sq": 1.0
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": 0.7142857142857144,
+        "batch_variance": 0.5952380952380953,
+        "predictive_kl": -0.6190476190476191,
+        "update_gap_sq": 0.9047619047619048
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 0,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": 0.023809523809523815,
+        "batch_variance": 0.023809523809523815,
+        "predictive_kl": -0.14285714285714288,
+        "update_gap_sq": 0.19047619047619052
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": -0.4523809523809524,
+        "batch_variance": -0.4523809523809524,
+        "predictive_kl": 0.30952380952380953,
+        "update_gap_sq": 0.4285714285714286
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": 0.28571428571428575,
+        "batch_variance": 0.28571428571428575,
+        "predictive_kl": 0.19047619047619052,
+        "update_gap_sq": -0.4285714285714286
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": 0.38095238095238104,
+        "batch_variance": 0.5000000000000001,
+        "predictive_kl": 0.38095238095238104,
+        "update_gap_sq": 0.3571428571428572
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 0.5,
+      "axis": 1,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": -0.3333333333333334,
+        "batch_variance": -0.3333333333333334,
+        "predictive_kl": 0.523809523809524,
+        "update_gap_sq": 1.0
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": 0.2142857142857143,
+        "batch_variance": 0.2142857142857143,
+        "predictive_kl": -0.14285714285714288,
+        "update_gap_sq": 0.8571428571428572
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": -0.07142857142857144,
+        "batch_variance": -0.1666666666666667,
+        "predictive_kl": 0.30952380952380953,
+        "update_gap_sq": 0.9285714285714287
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 0,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": 0.5476190476190477,
+        "batch_variance": 0.8333333333333335,
+        "predictive_kl": 0.09523809523809526,
+        "update_gap_sq": 0.880952380952381
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 0,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 0,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0,
+      "size": 2,
+      "rho": {
+        "entropy": -0.09523809523809526,
+        "batch_variance": -0.09523809523809526,
+        "predictive_kl": 0.0,
+        "update_gap_sq": 0.14285714285714288
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0,
+      "size": 4,
+      "rho": {
+        "entropy": -0.3571428571428572,
+        "batch_variance": -0.3571428571428572,
+        "predictive_kl": 0.14285714285714288,
+        "update_gap_sq": 0.38095238095238104
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 2,
+      "rho": {
+        "entropy": 0.04761904761904763,
+        "batch_variance": 0.04761904761904763,
+        "predictive_kl": 0.38095238095238104,
+        "update_gap_sq": -0.023809523809523815
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 1,
+      "clock": 0.5,
+      "size": 4,
+      "rho": {
+        "entropy": 0.4285714285714286,
+        "batch_variance": 0.4285714285714286,
+        "predictive_kl": 0.3571428571428572,
+        "update_gap_sq": 0.4285714285714286
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 1,
+      "clock": 1,
+      "size": 2,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    },
+    {
+      "law": "mixed",
+      "radius": 2,
+      "axis": 1,
+      "clock": 1,
+      "size": 4,
+      "rho": {
+        "entropy": null,
+        "batch_variance": null,
+        "predictive_kl": null,
+        "update_gap_sq": null
+      }
+    }
+  ]
+}

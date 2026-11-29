@@ -1,0 +1,18 @@
+{
+  "ssc_valid": {
+    "url": "https://zenkelab.org/datasets/ssc/ssc_valid.h5.gz",
+    "license": "CC BY 4.0",
+    "bytes": 155548348,
+    "published_md5": "555645b13e15fe270fbfe39cb763f805",
+    "archive_sha256": "4a49cd5c3e266e7765978699b0813f06e22c32b699eca126a2a0d3d292505ecc",
+    "extracted_sha256": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210"
+  },
+  "ssc_train": {
+    "url": "https://zenkelab.org/datasets/ssc/ssc_train.h5.gz",
+    "license": "CC BY 4.0",
+    "bytes": 1189043998,
+    "published_md5": "cc61f72a5a5b6d564a3cfdbc75dadcc5",
+    "archive_sha256": "b07dbebedb561e1c6f890c0adb1474afdad0e22c3227be099e6242aa55cffd5d",
+    "extracted_sha256": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f"
+  }
+}

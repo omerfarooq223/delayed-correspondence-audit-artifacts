@@ -1,0 +1,23 @@
+{
+  "arm": "frozen",
+  "seed": 35102,
+  "replay_ms": [
+    15.344584011472762,
+    13.121875002980232,
+    12.889166013337672
+  ],
+  "update_ms": [],
+  "forward_counts": [
+    10,
+    10,
+    10
+  ],
+  "backward_counts": [
+    0,
+    0,
+    0
+  ],
+  "worker_peak_mib": 304.40625,
+  "queries_per_replay": 0,
+  "loss": 0.5020623437594622
+}

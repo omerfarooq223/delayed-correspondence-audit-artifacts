@@ -1,0 +1,30 @@
+{
+  "selected_policy": "exact_0",
+  "selected_rates": {
+    "full": 0.02,
+    "exact_0": 0.02,
+    "exact_1": 0.02,
+    "exact_2": 0.02,
+    "exact_entropy": 0.02,
+    "exact_variance": 0.02,
+    "upm_1": 0.02
+  },
+  "sha256": {
+    "experiments/p3o/protocol.md": "bd288510f7af5c773d7f85a451c90d5c1a0884bd552f58adc237fd405bafb693",
+    "experiments/p3o/baseline_protocol_snapshot.md": "b1fea12ae9882d53f48242d8b93e0e727260b7db7876092bf467fc8219ed2e17",
+    "experiments/p3o/provenance_note.md": "2127cb65b8b8c84bdee3dab4ac497bd58187310d9147a924d8f758a4b3d3e8a9",
+    "experiments/p3o/calibration.json": "244764a90f3b1e5a085a9a1ade21c312700e61680f27fe2bfb352d4f674d8860",
+    "experiments/p3o/upm_zero_calibration.json": "251c001a0e4dc0e0f6e717afd375ae9b8b69337c3cbc12e48eb7861e598ce16f",
+    "experiments/p3o/design_freeze.json": "9762ce26e759294bb8b7856a405217a697a5e78b750ce327f7618497997f1cf0",
+    "experiments/p3o/baseline_repeat_freeze.json": "c886598829e2cc98e4a234fa86ea81c36d264679db188d2853ac0993abf87fd0",
+    "scripts/run_p3o_budget.py": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "scripts/run_p3o_upm_zero.py": "0fa78b920b463be1a1f9dc36e2883a1f2d8adb4f0c19ba95028be4fb004de289",
+    "scripts/run_p3n_query_cost.py": "062a3f5dcb4f1a427010a0eea6c7afbd05fabf048903d0cfafc63090b95cf5eb",
+    "scripts/run_p3m_stability.py": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "src/contextsurvival_snn/evaluation/provenance_queries.py": "76ca9c516f9d9aa67003a644b48760180b963fee716e6d00666552d25299e2f7",
+    "experiments/p3m/inventory.json": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "data/p3m/ssc_train.h5": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "data/p3m/ssc_valid.h5": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-05T22:10:05.502739+00:00",
+  "speakers": [
+    10,
+    11
+  ],
+  "sha256": {
+    "experiments/p3h/protocol.md": "1a5ef56f915d757cc774a1240f7d7a4533618e6c11f5a30aa92e4f6bb3663941",
+    "scripts/run_p3h_holdout.py": "79d1b411d3a06ca3fd3be19b24111467411f90c0c52c23e2ff82523eb4e42f26",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "scripts/run_p3g_mixed_control.py": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "experiments/p3f/evaluation_freeze.json": "146b4f70a086cd3e915813c508ba8867c2b5489484045ee24c58a998a563930c",
+    "experiments/p3/data_provenance.json": "b5a08132b63d3bcf579e71e40746399695424c7b3bd7a270aacb3580f5aaad93"
+  }
+}

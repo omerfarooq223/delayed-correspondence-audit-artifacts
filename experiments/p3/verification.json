@@ -1,0 +1,23 @@
+{
+  "verified_at_utc": "2026-11-05T17:17:27.366718+00:00",
+  "decision": "REVISE-SCOPE",
+  "submission_ready": false,
+  "pytest_passed": 338,
+  "pytest_skipped": 1,
+  "skip_reason": "CUDA runtime unavailable",
+  "ruff_check": "passed",
+  "ruff_format": "passed",
+  "prediction_rows_reproduced": 408,
+  "tuning_reproduced": true,
+  "all_archived_losses_recomputed": true,
+  "historical_sha256_checks_passed": 21,
+  "freeze_hashes_passed": true,
+  "tracked_historical_files_modified": false,
+  "device": "CPU",
+  "gpu_executed": false,
+  "study_a_executed": false,
+  "validation_or_heldout_evaluated": false,
+  "original_inventory_stop_preserved": true,
+  "branch": "codex/p3-original-paper-pilot",
+  "remote_push_merge_submission_outreach": false
+}

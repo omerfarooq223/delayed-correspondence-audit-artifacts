@@ -1,0 +1,137 @@
+{
+  "task_gate_passed": true,
+  "task_group_contrasts": [
+    0.3216046736643722,
+    0.17857715617249537,
+    0.23938471467134742,
+    0.24265835016092197
+  ],
+  "task_mean_contrast": 0.24555622366728422,
+  "controls": [
+    {
+      "speaker": 2,
+      "seed": 31101,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 2,
+      "seed": 31102,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 2,
+      "seed": 31103,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 2,
+      "seed": 31104,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 2,
+      "seed": 31105,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 2,
+      "seed": 31106,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 3,
+      "seed": 31101,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 3,
+      "seed": 31102,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 3,
+      "seed": 31103,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 3,
+      "seed": 31104,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 3,
+      "seed": 31105,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 3,
+      "seed": 31106,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 6,
+      "seed": 31101,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 6,
+      "seed": 31102,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 6,
+      "seed": 31103,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 6,
+      "seed": 31104,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 6,
+      "seed": 31105,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 6,
+      "seed": 31106,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 7,
+      "seed": 31101,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 7,
+      "seed": 31102,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 7,
+      "seed": 31103,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 7,
+      "seed": 31104,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 7,
+      "seed": 31105,
+      "structured_max_gap": 0.0
+    },
+    {
+      "speaker": 7,
+      "seed": 31106,
+      "structured_max_gap": 0.0
+    }
+  ],
+  "runtime_seconds": 5.242451292055193,
+  "protocol_sha256": "85d1cb5efe5a71251437c07dd83cc52211187ee4755f1e9058d04c40c5dd395f",
+  "source_sha256": "5e7732a31acf238310651cdeb2b7de550219c6c53b09e543ea2c3a933ffc844a",
+  "device": "CPU",
+  "rows": 408
+}

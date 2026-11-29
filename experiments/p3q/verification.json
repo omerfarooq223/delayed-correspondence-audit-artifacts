@@ -1,0 +1,18 @@
+{
+  "all_passed": true,
+  "calibration_trajectories": 156,
+  "evaluation_trajectories": 96,
+  "historical_control_trajectories_matching_exactly": 72,
+  "scored_predictions_per_trajectory": 128,
+  "pure_queries": 0,
+  "mean_pure_minus_exact": 0.0035660256495854553,
+  "interval95": [
+    -0.0008822320873476709,
+    0.008014283386518582
+  ],
+  "positive_cohorts": 7,
+  "meaningful_increment_pass": false,
+  "protocol_commit": "018eca6",
+  "selection_commit": "bbfe84d",
+  "evaluation_sha256": "f7ae2b28f1eadf4ccef551b6b5f782e5c3a757ae38a001ebc4b6ea2f2fc0b04b"
+}

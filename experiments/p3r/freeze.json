@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-30",
+  "sha256": {
+    "scripts/run_p3r_delay_resources.py": "9ed690e182bd300c5062b71c2c470185ad2b312d106ee681e78dc348af941f72",
+    "experiments/p3r/protocol.md": "be84e093905bd25115847a997e988338ee93b9e18dc26b19631ff279c1546b2c",
+    "scripts/run_p3q_pure_pairs.py": "1b3b1f811be83d3e147c58000907b6b67f525d51a51d9d21efc84613beb659da",
+    "experiments/p3m/inventory.json": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267"
+  }
+}

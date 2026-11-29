@@ -1,0 +1,12 @@
+{
+  "screen_trajectories": 120,
+  "byte_identical_repeat": true,
+  "all_recorded_losses_recomputed": true,
+  "validation_mean_gain": 0.014010509753244957,
+  "screen_passed": false,
+  "policy_tuning_executed": false,
+  "heldout_model_outcomes_computed": false,
+  "tests_passed": 338,
+  "tests_skipped": 1,
+  "skip_reason": "CUDA runtime unavailable"
+}

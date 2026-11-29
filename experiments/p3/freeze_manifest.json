@@ -1,0 +1,10 @@
+{
+  "frozen_at_utc": "2026-11-05T17:06:09.800972+00:00",
+  "base_commit": "71cd80de9970f3a095962045a6e704095bd94f18",
+  "sha256": {
+    "experiments/p3/protocol.json": "4c0289dfb401fdf6686f5caa9935187d9dcff85db84324d008e0fae4a2f3da49",
+    "docs/p3/frozen_protocol.md": "7d825190585deb672707d8748cb10e608260be073e26be167cfa22be4105eef7",
+    "docs/p3/research_thesis.md": "ad4c14fc2e13985b02e2e2f85d287b1ec755eac6bd60b08061fee9b411e5c78e"
+  },
+  "status": "before P3 outcomes; no SHD labels/spikes read"
+}

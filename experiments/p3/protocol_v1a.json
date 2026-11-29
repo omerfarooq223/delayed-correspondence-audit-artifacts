@@ -1,0 +1,84 @@
+{
+  "version": "P3-1a",
+  "date": "2026-11-05",
+  "scope": "bounded SHD binary online readout pilot; A designed only",
+  "classes": [
+    0,
+    1
+  ],
+  "speaker_sorted_positions": {
+    "tuning": [
+      0,
+      1
+    ],
+    "pilot": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "validation_reserved": [
+      6,
+      7
+    ],
+    "heldout_reserved": [
+      8,
+      9
+    ]
+  },
+  "tuning_seeds": [
+    31001,
+    31002
+  ],
+  "pilot_seeds": [
+    31101,
+    31102,
+    31103,
+    31104,
+    31105,
+    31106
+  ],
+  "lr_grid": [
+    0.25,
+    1.0,
+    4.0
+  ],
+  "window_examples": 16,
+  "pairs_per_window": 8,
+  "tags_per_window": 2,
+  "delay_windows": 1,
+  "lif": {
+    "input_channels": 700,
+    "pooled_channels": 70,
+    "dt_seconds": 0.005,
+    "duration_seconds": 1.0,
+    "leak": 0.9,
+    "input_divisor": 10.0,
+    "threshold": 1.0,
+    "temporal_bins": 4,
+    "feature_l2": 2.8284271247461903
+  },
+  "weight_decay": 0.0001,
+  "methods": [
+    "frozen",
+    "tagged",
+    "exact",
+    "easy",
+    "upm",
+    "pm",
+    "exact_random",
+    "exact_entropy",
+    "exact_variance",
+    "exact_predictive_kl",
+    "easy_random",
+    "upm_random",
+    "pm_random"
+  ],
+  "task_gate_nats": 0.02,
+  "policy_gate_nats": 0.01,
+  "group_direction_min": 3,
+  "minimum_examples_per_pilot_speaker": 48,
+  "compute_limit_seconds": 600,
+  "download_limit_seconds": 1200,
+  "protected": "No legacy heldout generators; no official SHD test download; no reserved speaker labels/spikes"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "STOP_INSUFFICIENT_INVENTORY",
+  "heldout_records": 1381,
+  "original_stream_counts": [
+    163,
+    224,
+    103,
+    210,
+    167,
+    181,
+    158,
+    175
+  ],
+  "required_per_stream": 128,
+  "model_outcomes_computed": false,
+  "balanced_metadata_feasibility": [
+    173,
+    173,
+    173,
+    173,
+    173,
+    172,
+    172,
+    172
+  ]
+}

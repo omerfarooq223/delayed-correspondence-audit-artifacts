@@ -1,0 +1,72 @@
+[
+  {
+    "claim": "recurrent validation frozen",
+    "recomputed": 0.6886364493726027,
+    "reported": 0.68864
+  },
+  {
+    "claim": "recurrent validation tagged",
+    "recomputed": 0.6936614025746369,
+    "reported": 0.69366
+  },
+  {
+    "claim": "recurrent validation upm_random",
+    "recomputed": 0.7194749554231142,
+    "reported": 0.71947
+  },
+  {
+    "claim": "recurrent validation upm_variance",
+    "recomputed": 0.6229136663928835,
+    "reported": 0.62291
+  },
+  {
+    "claim": "recurrent validation upm_transplant",
+    "recomputed": 0.6228390426193882,
+    "reported": 0.62284
+  },
+  {
+    "claim": "mixed validation",
+    "recomputed": 0.631590584357683,
+    "reported": 0.63159
+  },
+  {
+    "claim": "holdout random",
+    "recomputed": 0.5093361515448325,
+    "reported": 0.50934
+  },
+  {
+    "claim": "holdout mixed_random",
+    "recomputed": 0.40630175043932265,
+    "reported": 0.4063
+  },
+  {
+    "claim": "holdout variance",
+    "recomputed": 0.40297147134939826,
+    "reported": 0.40297
+  },
+  {
+    "claim": "random_minus_mixed_random",
+    "recomputed": 0.10303440110550988,
+    "reported": 0.10303
+  },
+  {
+    "claim": "mixed_random_minus_variance",
+    "recomputed": 0.003330279089924393,
+    "reported": 0.00333
+  },
+  {
+    "claim": "P2A entropy correlation",
+    "recomputed": 0.22530538228901692,
+    "reported": 0.22531
+  },
+  {
+    "claim": "P2A variance correlation",
+    "recomputed": 0.22559154993290523,
+    "reported": 0.22559
+  },
+  {
+    "claim": "P2C continuation",
+    "recomputed": 0.0010649299193033973,
+    "reported": 0.001065
+  }
+]

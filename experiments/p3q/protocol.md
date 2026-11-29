@@ -1,0 +1,15 @@
+# P3Q post-review equal-label-only ablation
+
+Frozen before new outcomes on 2026-11-30 (Asia/Karachi). Existing P3O confirmation cohorts have already been inspected. This is a post-review ablation on consumed evaluation data, not independent confirmation. Historical thresholds and failures remain unchanged.
+
+Question: does learning from ambiguous mixed-label pairs improve future prediction beyond supervised updates on publicly resolved equal-label pairs?
+
+Reuse P3M source records, calibration and eight P3O cohorts; no new recording access or regrouping. All arms share three source-training/order seeds 35101--35103, source architecture, preprocessing, initialization, 16-record windows, one-window delay, four-window memory, SGD decay .0001, clipping norm 1, and exact original update timing. Score predictions after 32 startup predictions; average three orders within cohort and weight eight cohorts equally. Repeated orders and recordings are not independent inference units.
+
+Arms: frozen, pure-pair-only, zero-query exact, and efficient complete targets. Pure uses only public equal-pair BCE, zeroing mixed-pair terms while retaining the original denominator (all pairs in replay memory). This isolates addition of the mixed likelihood without implicitly increasing pure-example weight. No hidden targets enter the pure objective. Include common-rate and separately calibration-tuned comparisons. Each updating arm receives grid {.005,.02,.08,.32}, four calibration cohorts and three orders; ties favor smaller rate. Freeze selected rates before evaluation. No held-out retuning or alternate normalization after outcomes.
+
+Primary output is signed pure-minus-exact future log loss, descriptive paired t interval with 7df, cohort values and number positive, plus accuracy and actual paid provider calls. Meaningful incremental evidence requires mean >=.002 nats, two-sided 95% interval above zero and at least six positive cohorts under both common and tuned rates. This new ablation threshold is one fifth of the original .01 tolerated predictive cost: a small but non-negligible increment relative to that existing operating scale. It is not a new acceptance threshold or an amended P3O gate. Absence of a pass does not prove equivalence.
+
+Verify data SHA256 against historical provenance. Re-run all four controls in the current environment rather than mix old and new numerical environments. Stop on nonfinite outputs, budget/target leakage, source/split changes or a two-hour CPU cap per phase. If data unavailable or initial timing projects above cap, preserve runner and report blocked; do not invent outcomes. No GPU requirement assumed. Runtime is CPU wall time including model replay, not energy or hardware cost. No large architecture/delay sweep.
+
+Before model outcomes, commit protocol, driver and hash manifest. After calibration, commit selection file/hash before evaluation. Report unfavorable or inconclusive results. No change to manuscript practical claims without observing and auditing outcomes.

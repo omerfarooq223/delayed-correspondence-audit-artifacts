@@ -1,0 +1,54 @@
+{
+  "shd_test": {
+    "per_group": {
+      "4": {
+        "distinct_used_speakers": 1,
+        "distinct_scored_speakers": 1
+      },
+      "5": {
+        "distinct_used_speakers": 1,
+        "distinct_scored_speakers": 1
+      }
+    },
+    "distinct_used_speakers": 2,
+    "distinct_scored_speakers": 2
+  },
+  "ssc_test": {
+    "per_group": {
+      "0": {
+        "distinct_used_speakers": 48,
+        "distinct_scored_speakers": 48
+      },
+      "1": {
+        "distinct_used_speakers": 50,
+        "distinct_scored_speakers": 50
+      },
+      "2": {
+        "distinct_used_speakers": 38,
+        "distinct_scored_speakers": 38
+      },
+      "3": {
+        "distinct_used_speakers": 49,
+        "distinct_scored_speakers": 49
+      },
+      "4": {
+        "distinct_used_speakers": 55,
+        "distinct_scored_speakers": 55
+      },
+      "5": {
+        "distinct_used_speakers": 51,
+        "distinct_scored_speakers": 51
+      },
+      "6": {
+        "distinct_used_speakers": 50,
+        "distinct_scored_speakers": 50
+      },
+      "7": {
+        "distinct_used_speakers": 47,
+        "distinct_scored_speakers": 47
+      }
+    },
+    "distinct_used_speakers": 388,
+    "distinct_scored_speakers": 388
+  }
+}

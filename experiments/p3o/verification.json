@@ -1,0 +1,15 @@
+{
+  "evaluation_trajectories": 240,
+  "all_losses_recomputed": true,
+  "all_targets_and_query_budgets_verified": true,
+  "minimum_distance_from_accuracy_tie": 1.5260693716823148e-05,
+  "distinct_scored_speakers": 370,
+  "primary_screens_passed": true,
+  "sealed_groups_consumed": true,
+  "calibration_trajectories": 396,
+  "all_completed_stages_byte_identical_on_repeat": true,
+  "tests_passed": 349,
+  "tests_skipped": 1,
+  "skip_reason": "CUDA runtime unavailable",
+  "zero_query_oracle_invariance_regression": "passed"
+}

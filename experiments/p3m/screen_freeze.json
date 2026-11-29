@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "experiments/p3m/protocol.md": "e6015a2027c482607a67043462637cb75e2ff0bb1fb9bc85ecee564e8afb1b67",
+    "experiments/p3m/inventory_amendment.md": "635da51669f46e8883ee967e083aba1f8d7467bec036b58d151a92773fe5110e",
+    "experiments/p3m/data_provenance.json": "64392fce030b640944053993b358e8e1b931019eaeab379a179653e12d21fa24",
+    "experiments/p3m/inventory.json": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "scripts/run_p3m_stability.py": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "scripts/audit_p3m_inventory.py": "5943aae0d6c0181b121e35728391283927ded06448f52ddd50703eeb85996bb0",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "scripts/run_p3l_stability.py": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad"
+  }
+}

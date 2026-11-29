@@ -1,0 +1,13 @@
+{
+  "status": "STOPPED_P3_1_BEFORE_MODEL_EVALUATION",
+  "error": "insufficient pilot class recordings",
+  "pilot_authorized_class_counts": {
+    "2": 103,
+    "3": 58,
+    "6": 53,
+    "7": 86
+  },
+  "n_model_updates": 0,
+  "n_measured_predictions": 0,
+  "stopped_at_utc": "2026-11-05T17:10:55.345181+00:00"
+}

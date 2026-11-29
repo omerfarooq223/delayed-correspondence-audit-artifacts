@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "delay_trajectories": 360,
+  "exact_delay_one_control_matches": 72,
+  "isolated_resource_workers": 12,
+  "measured_resource_replays": 36,
+  "hardware": "Apple M2",
+  "protocol_commit": "75e02f6",
+  "new_independent_cohorts": false,
+  "delay_and_update_count_separated": false
+}

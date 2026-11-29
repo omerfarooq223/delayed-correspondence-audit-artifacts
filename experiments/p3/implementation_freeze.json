@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-11-05T17:09:33.749809+00:00",
+  "status": "11 independent synthetic checks pass; no SHD outcomes yet",
+  "sha256": {
+    "src/contextsurvival_snn/evaluation/pivot_p3.py": "392a28f5046764fd9ef752e588dc0b570482180de153f2a41d7415a4374869ae",
+    "tests/test_pivot_p3.py": "2c9979b6fd0911fe0df820c64e5bf98f817ad6c5d2eb315c565311b7d5117007"
+  }
+}

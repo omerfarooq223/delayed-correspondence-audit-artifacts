@@ -1,0 +1,19 @@
+[
+  {
+    "path": "docs/pivot_p2e_backup_verification.md",
+    "action": "excluded private backup-location note",
+    "original_sha256": "22250610f2d9c6566c0b2bd089d0dce260f9b12cf68815abf22809031903821b"
+  },
+  {
+    "path": "docs/pivot_p0_completion_report.md",
+    "action": "redacted machine-specific path only",
+    "original_sha256": "a1f5c0bc516b1e7a850adab0a29092cc7d49cb85cc7d1fbf7d1a261c6b633a6c",
+    "release_sha256": "827fba6618bd69262c32456c7faa2e456dfc85fe02e74b954fcdefc731d50a2b"
+  },
+  {
+    "path": "experiments/p3m/initial_inventory_error.txt",
+    "action": "redacted machine-specific path only",
+    "original_sha256": "940bee84193f2d800de58b875ef60366cff60496b6cba6572f23bc9b5421f0a3",
+    "release_sha256": "e605ad85c8659c0de51546ed21cd71693d36c60b9b870c60f02979a1ca9ace6f"
+  }
+]

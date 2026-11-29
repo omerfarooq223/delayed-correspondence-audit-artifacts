@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<PRIVATE_LOCAL_PATH> Repositories/ContextSurvival-SNN/scripts/audit_p3m_inventory.py", line 125, in <module>
+    json.dump(audit(), out, indent=2)
+              ^^^^^^^
+  File "<PRIVATE_LOCAL_PATH> Repositories/ContextSurvival-SNN/scripts/audit_p3m_inventory.py", line 78, in audit
+    assert len(ids) >= 128, (partition, group, len(ids))
+           ^^^^^^^^^^^^^^^
+AssertionError: ('heldout', 2, 103)

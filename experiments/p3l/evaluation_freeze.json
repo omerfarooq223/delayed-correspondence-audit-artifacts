@@ -1,0 +1,24 @@
+{
+  "common_rate": 1.0,
+  "selected_rates": {
+    "tagged": 1.0,
+    "exact_anonymous": 1.0,
+    "exact_mixed_random": 1.0,
+    "upm_anonymous": 1.0,
+    "upm_random": 1.0,
+    "upm_mixed_random": 1.0,
+    "upm_variance": 1.0
+  },
+  "sha256": {
+    "experiments/p3l/protocol.md": "153bdfc80db3f02c4b1468cbff0e30e1f4d01da7839f71403d8197a260d674e7",
+    "experiments/p3l/design_freeze.json": "46f5ebe1892d5773eddeec5c08d44ef0adfde3c7743bc75ca2d672df524d63ca",
+    "experiments/p3l/tuning.json": "ce342916999b3999d4c97e922dc28a9f4413fe54db9cca5e5935f6e80969e4c5",
+    "experiments/p3l/inventory.json": "5e97cd3d694ae5f19964a4a4cd22ac3115fb5495dfbe129b1cd6c028ce25d9f8",
+    "experiments/p3l/data_provenance.json": "6ed9b771e735ec8d0440272fbe03a4b266878b1964426c30bf7df69dd402a2a9",
+    "scripts/run_p3l_stability.py": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad",
+    "scripts/audit_p3l_inventory.py": "92625c84d51cbab1cb35f73d8d1ffff579218bf07e929ab5930adc8aad3fde8d",
+    "scripts/summarize_p3l.py": "e87b033ed6bbc1cfe50c31a86320d83257285bc7eb4a54299aa17ebae3dec871",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "scripts/run_p3g_mixed_control.py": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac"
+  }
+}

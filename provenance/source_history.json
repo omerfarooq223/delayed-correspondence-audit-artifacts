@@ -1,0 +1,68 @@
+{
+  "release_date": "2026-11-30",
+  "original_head": "7960d8d2654c77bd7eeb9e32ad17122f5d447cd4",
+  "original_namespace": "contextsurvival_snn",
+  "note": "This repository is a curated release assembled after the experiments. Release commits are not original experimental freezes. Original local commits and frozen manifests are retained as provenance; they were not public preregistrations. Full original branches and unrelated research remain in the private source repository.",
+  "selected_original_commits": {
+    "4ce1e34": {
+      "commit": "4ce1e349bb7be9c3cdbf445b218a89589ce26247",
+      "author_time": "2026-11-07T16:55:43+05:00",
+      "commit_time": "2026-11-07T16:55:43+05:00",
+      "subject": "Freeze calibrated provenance-budget hypothesis before reserved-speaker outcomes"
+    },
+    "0849378": {
+      "commit": "0849378f35f63229e213eb003ee72f3bd151530d",
+      "author_time": "2026-11-07T16:57:28+05:00",
+      "commit_time": "2026-11-07T16:57:28+05:00",
+      "subject": "Freeze equal-rate budget calibration and prospective noninferiority implementation"
+    },
+    "fa456ff": {
+      "commit": "fa456ff2db9790629d29fee9e27092dc6f4f7df9",
+      "author_time": "2026-11-07T17:01:57+05:00",
+      "commit_time": "2026-11-07T17:01:57+05:00",
+      "subject": "Seal zero-query budget, comparison rates and confirmation inputs before test execution"
+    },
+    "da793e7": {
+      "commit": "da793e7838a4ae65c32dac061db575098a76b724",
+      "author_time": "2026-11-07T17:23:33+05:00",
+      "commit_time": "2026-11-07T17:23:33+05:00",
+      "subject": "Confirm calibrated provenance savings with useful reserved-speaker online learning"
+    },
+    "018eca6": {
+      "commit": "018eca6e67f359e1791bf4561fc3188deb3b2219",
+      "author_time": "2026-11-30T02:53:51+05:00",
+      "commit_time": "2026-11-30T02:53:51+05:00",
+      "subject": "Freeze post-review pure-pair ablation before outcomes"
+    },
+    "bbfe84d": {
+      "commit": "bbfe84d5e917138c12bf1149112900f70f518b66",
+      "author_time": "2026-11-30T03:04:02+05:00",
+      "commit_time": "2026-11-30T03:04:02+05:00",
+      "subject": "Freeze calibrated pure-pair and matched control rates before ablation evaluation"
+    },
+    "176472c": {
+      "commit": "176472c8c28757e388c4b7d787c4b9bd3cf513ed",
+      "author_time": "2026-11-30T03:05:41+05:00",
+      "commit_time": "2026-11-30T03:05:41+05:00",
+      "subject": "Report inconclusive mixed-pair increment with exactly reproduced controls"
+    },
+    "75e02f6": {
+      "commit": "75e02f6af9dacafeb808cc6ec99d080bb491259f",
+      "author_time": "2026-11-30T03:46:58+05:00",
+      "commit_time": "2026-11-30T03:46:58+05:00",
+      "subject": "Freeze bounded delay sensitivity and isolated CPU resource profile"
+    },
+    "ff27f99": {
+      "commit": "ff27f9934b8652974abb85ffe96f0741edd7ab84",
+      "author_time": "2026-11-30T03:50:11+05:00",
+      "commit_time": "2026-11-30T03:50:11+05:00",
+      "subject": "Report delay sensitivity and measured CPU costs with explicit remaining review gaps"
+    },
+    "7960d8d": {
+      "commit": "7960d8d2654c77bd7eeb9e32ad17122f5d447cd4",
+      "author_time": "2026-11-30T04:01:16+05:00",
+      "commit_time": "2026-11-30T04:01:16+05:00",
+      "subject": "Shorten audit to eight-page ceiling and replace drafting language with precise methods"
+    }
+  }
+}

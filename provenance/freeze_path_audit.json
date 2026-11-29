@@ -1,0 +1,737 @@
+[
+  {
+    "manifest": "experiments/p3/amendment_freeze.json",
+    "path": "experiments/p3/protocol_v1a.json",
+    "sha256": "85d1cb5efe5a71251437c07dd83cc52211187ee4755f1e9058d04c40c5dd395f",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/amendment_freeze.json",
+    "path": "docs/p3/inventory_amendment.md",
+    "sha256": "035fec4e9cfcb514d6f0caae60ccbf8ded2783d312c1441190c6d760e2d48bc3",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/amendment_freeze.json",
+    "path": "src/contextsurvival_snn/evaluation/pivot_p3.py",
+    "sha256": "5e7732a31acf238310651cdeb2b7de550219c6c53b09e543ea2c3a933ffc844a",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/amendment_freeze.json",
+    "path": "tests/test_pivot_p3.py",
+    "sha256": "2c9979b6fd0911fe0df820c64e5bf98f817ad6c5d2eb315c565311b7d5117007",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/freeze_manifest.json",
+    "path": "experiments/p3/protocol.json",
+    "sha256": "4c0289dfb401fdf6686f5caa9935187d9dcff85db84324d008e0fae4a2f3da49",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/freeze_manifest.json",
+    "path": "docs/p3/frozen_protocol.md",
+    "sha256": "7d825190585deb672707d8748cb10e608260be073e26be167cfa22be4105eef7",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/freeze_manifest.json",
+    "path": "docs/p3/research_thesis.md",
+    "sha256": "ad4c14fc2e13985b02e2e2f85d287b1ec755eac6bd60b08061fee9b411e5c78e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/implementation_freeze.json",
+    "path": "src/contextsurvival_snn/evaluation/pivot_p3.py",
+    "sha256": "392a28f5046764fd9ef752e588dc0b570482180de153f2a41d7415a4374869ae",
+    "status": "alternate_path_match",
+    "snapshot": "experiments/p3/archive/pilot_v1.py"
+  },
+  {
+    "manifest": "experiments/p3/implementation_freeze.json",
+    "path": "tests/test_pivot_p3.py",
+    "sha256": "2c9979b6fd0911fe0df820c64e5bf98f817ad6c5d2eb315c565311b7d5117007",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3/study_a_freeze.json",
+    "path": "docs/p3/study_a_execution_spec.md",
+    "sha256": "7c19e6a0b18cf5cff69bf844df366d36b10b644720e06e8438e97fa3579c21c5",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3b/freeze.json",
+    "path": "docs/p3/study_a_execution_spec.md",
+    "sha256": "7c19e6a0b18cf5cff69bf844df366d36b10b644720e06e8438e97fa3579c21c5",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3b/freeze.json",
+    "path": "docs/p3b_controlled_factorial_protocol.md",
+    "sha256": "bf7af7e15c17d379ee950b45c24338cac566d9b6e44778ef5622fd36f1a5c2fd",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3b/freeze.json",
+    "path": "scripts/run_p3b_factorial.py",
+    "sha256": "98d4d9ef27416cdd9fe7c16ebb71c9c6a80913121060b90307d502baee34eba2",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3f/evaluation_freeze.json",
+    "path": "experiments/p3f/design.md",
+    "sha256": "a002e7666cbea5349b452f5b0b1ffbd0d4776f9f3aba3d5e8e1ca5391a9e382a",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3f/evaluation_freeze.json",
+    "path": "experiments/p3f/development.json",
+    "sha256": "b7e12e24cc64f399d1d6881d106ff85610c0ede0272b3576c5cecd1733de45a5",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3f/evaluation_freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3f/evaluation_freeze.json",
+    "path": "experiments/p3/data_provenance.json",
+    "sha256": "b5a08132b63d3bcf579e71e40746399695424c7b3bd7a270aacb3580f5aaad93",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3g/freeze.json",
+    "path": "experiments/p3g/protocol.md",
+    "sha256": "9695cb5ef590ce758098f6660df41f39483bbe045cf0f4173aea1d3288653f71",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3g/freeze.json",
+    "path": "scripts/run_p3g_mixed_control.py",
+    "sha256": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3g/freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3g/freeze.json",
+    "path": "experiments/p3f/evaluation.json",
+    "sha256": "e0f05c4e4d7ce6b12e1400b3bb93b907f5d75faed635ced6c2a6d212ece7e986",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3g/freeze.json",
+    "path": "experiments/p3f/evaluation_freeze.json",
+    "sha256": "146b4f70a086cd3e915813c508ba8867c2b5489484045ee24c58a998a563930c",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3h/freeze.json",
+    "path": "experiments/p3h/protocol.md",
+    "sha256": "1a5ef56f915d757cc774a1240f7d7a4533618e6c11f5a30aa92e4f6bb3663941",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3h/freeze.json",
+    "path": "scripts/run_p3h_holdout.py",
+    "sha256": "79d1b411d3a06ca3fd3be19b24111467411f90c0c52c23e2ff82523eb4e42f26",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3h/freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3h/freeze.json",
+    "path": "scripts/run_p3g_mixed_control.py",
+    "sha256": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3h/freeze.json",
+    "path": "experiments/p3f/evaluation_freeze.json",
+    "sha256": "146b4f70a086cd3e915813c508ba8867c2b5489484045ee24c58a998a563930c",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3h/freeze.json",
+    "path": "experiments/p3/data_provenance.json",
+    "sha256": "b5a08132b63d3bcf579e71e40746399695424c7b3bd7a270aacb3580f5aaad93",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3j/freeze.json",
+    "path": "experiments/p3j/protocol.md",
+    "sha256": "c6c70511c90169ec0e9c3173340c369f99a7943f656dedd9a3d097aba8913aa3",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3j/freeze.json",
+    "path": "scripts/run_p3j_public_credit.py",
+    "sha256": "54ff9aff34346ebd1692118f26902bf991e57242accb2b850c9bf584b82cfa27",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3j/freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3j/freeze.json",
+    "path": "scripts/run_p3g_mixed_control.py",
+    "sha256": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3j/freeze.json",
+    "path": "experiments/p3g/results.json",
+    "sha256": "572c1e2e68f601c79ee00db87b8f58dc97bc453d5c14a8e6066b963748921cc6",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/design_freeze.json",
+    "path": "experiments/p3l/protocol.md",
+    "sha256": "153bdfc80db3f02c4b1468cbff0e30e1f4d01da7839f71403d8197a260d674e7",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/design_freeze.json",
+    "path": "scripts/run_p3l_stability.py",
+    "sha256": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/design_freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/design_freeze.json",
+    "path": "scripts/run_p3g_mixed_control.py",
+    "sha256": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "experiments/p3l/protocol.md",
+    "sha256": "153bdfc80db3f02c4b1468cbff0e30e1f4d01da7839f71403d8197a260d674e7",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "experiments/p3l/design_freeze.json",
+    "sha256": "46f5ebe1892d5773eddeec5c08d44ef0adfde3c7743bc75ca2d672df524d63ca",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "experiments/p3l/tuning.json",
+    "sha256": "ce342916999b3999d4c97e922dc28a9f4413fe54db9cca5e5935f6e80969e4c5",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "experiments/p3l/inventory.json",
+    "sha256": "5e97cd3d694ae5f19964a4a4cd22ac3115fb5495dfbe129b1cd6c028ce25d9f8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "experiments/p3l/data_provenance.json",
+    "sha256": "6ed9b771e735ec8d0440272fbe03a4b266878b1964426c30bf7df69dd402a2a9",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "scripts/run_p3l_stability.py",
+    "sha256": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "scripts/audit_p3l_inventory.py",
+    "sha256": "92625c84d51cbab1cb35f73d8d1ffff579218bf07e929ab5930adc8aad3fde8d",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "scripts/summarize_p3l.py",
+    "sha256": "e87b033ed6bbc1cfe50c31a86320d83257285bc7eb4a54299aa17ebae3dec871",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3l/evaluation_freeze.json",
+    "path": "scripts/run_p3g_mixed_control.py",
+    "sha256": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "experiments/p3m/protocol.md",
+    "sha256": "e6015a2027c482607a67043462637cb75e2ff0bb1fb9bc85ecee564e8afb1b67",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "experiments/p3m/inventory_amendment.md",
+    "sha256": "635da51669f46e8883ee967e083aba1f8d7467bec036b58d151a92773fe5110e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "experiments/p3m/data_provenance.json",
+    "sha256": "64392fce030b640944053993b358e8e1b931019eaeab379a179653e12d21fa24",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "scripts/run_p3m_stability.py",
+    "sha256": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "scripts/audit_p3m_inventory.py",
+    "sha256": "5943aae0d6c0181b121e35728391283927ded06448f52ddd50703eeb85996bb0",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3m/screen_freeze.json",
+    "path": "scripts/run_p3l_stability.py",
+    "sha256": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "experiments/p3n/protocol.md",
+    "sha256": "67048f0b2c57c7f6ecb7ddd937fd60ee751b72e82ad5ca4b946da8c0cbe5e872",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "src/contextsurvival_snn/evaluation/provenance_queries.py",
+    "sha256": "76ca9c516f9d9aa67003a644b48760180b963fee716e6d00666552d25299e2f7",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "tests/test_provenance_queries.py",
+    "sha256": "1dfda8e64ca496aa0000eeb542d6bde78f64dcb131ad0daf9b3f78282ea8dfc3",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "scripts/run_p3n_query_cost.py",
+    "sha256": "062a3f5dcb4f1a427010a0eea6c7afbd05fabf048903d0cfafc63090b95cf5eb",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "scripts/run_p3m_stability.py",
+    "sha256": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "scripts/run_p3l_stability.py",
+    "sha256": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "experiments/p3l/inventory.json",
+    "sha256": "5e97cd3d694ae5f19964a4a4cd22ac3115fb5495dfbe129b1cd6c028ce25d9f8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "experiments/p3m/data_provenance.json",
+    "sha256": "64392fce030b640944053993b358e8e1b931019eaeab379a179653e12d21fa24",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "experiments/p3l/data_provenance.json",
+    "sha256": "6ed9b771e735ec8d0440272fbe03a4b266878b1964426c30bf7df69dd402a2a9",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "data/p3m/ssc_train.h5",
+    "sha256": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "data/p3m/ssc_valid.h5",
+    "sha256": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "data/p3l/ssc_test.h5",
+    "sha256": "37eb723ad795cfba2a85cb78de7f0f1f2115ddfbe71fa4c979a7722e31a16253",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3n/freeze.json",
+    "path": "data/p3l/shd_test.h5",
+    "sha256": "47d8621a092cb483bea9448a93c0a3375a6726d370045090c2f7a77f70f95df3",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "experiments/p3o/protocol.md",
+    "sha256": "b1fea12ae9882d53f48242d8b93e0e727260b7db7876092bf467fc8219ed2e17",
+    "status": "alternate_path_match",
+    "snapshot": "experiments/p3o/baseline_protocol_snapshot.md"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "scripts/run_p3o_upm_zero.py",
+    "sha256": "097dd545fd492e3ba496982adb9dad2a93fc42dc20d2ed988c7897d81bc4332a",
+    "status": "archived_match",
+    "snapshot": "provenance/frozen_sources/097dd545fd492e3ba496982adb9dad2a93fc42dc20d2ed988c7897d81bc4332a/scripts/run_p3o_upm_zero.py"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "scripts/run_p3o_budget.py",
+    "sha256": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "experiments/p3o/calibration.json",
+    "sha256": "244764a90f3b1e5a085a9a1ade21c312700e61680f27fe2bfb352d4f674d8860",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "data/p3m/ssc_train.h5",
+    "sha256": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_freeze.json",
+    "path": "data/p3m/ssc_valid.h5",
+    "sha256": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "experiments/p3o/protocol.md",
+    "sha256": "bd288510f7af5c773d7f85a451c90d5c1a0884bd552f58adc237fd405bafb693",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "experiments/p3o/baseline_protocol_snapshot.md",
+    "sha256": "b1fea12ae9882d53f48242d8b93e0e727260b7db7876092bf467fc8219ed2e17",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "scripts/run_p3o_upm_zero.py",
+    "sha256": "0fa78b920b463be1a1f9dc36e2883a1f2d8adb4f0c19ba95028be4fb004de289",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "scripts/run_p3o_budget.py",
+    "sha256": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "experiments/p3o/calibration.json",
+    "sha256": "244764a90f3b1e5a085a9a1ade21c312700e61680f27fe2bfb352d4f674d8860",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "data/p3m/ssc_train.h5",
+    "sha256": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/baseline_repeat_freeze.json",
+    "path": "data/p3m/ssc_valid.h5",
+    "sha256": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "experiments/p3o/protocol.md",
+    "sha256": "bd288510f7af5c773d7f85a451c90d5c1a0884bd552f58adc237fd405bafb693",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "scripts/run_p3o_budget.py",
+    "sha256": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "scripts/run_p3n_query_cost.py",
+    "sha256": "062a3f5dcb4f1a427010a0eea6c7afbd05fabf048903d0cfafc63090b95cf5eb",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "scripts/run_p3m_stability.py",
+    "sha256": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "src/contextsurvival_snn/evaluation/provenance_queries.py",
+    "sha256": "76ca9c516f9d9aa67003a644b48760180b963fee716e6d00666552d25299e2f7",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "experiments/p3m/data_provenance.json",
+    "sha256": "64392fce030b640944053993b358e8e1b931019eaeab379a179653e12d21fa24",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "data/p3m/ssc_train.h5",
+    "sha256": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/design_freeze.json",
+    "path": "data/p3m/ssc_valid.h5",
+    "sha256": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/protocol.md",
+    "sha256": "bd288510f7af5c773d7f85a451c90d5c1a0884bd552f58adc237fd405bafb693",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/baseline_protocol_snapshot.md",
+    "sha256": "b1fea12ae9882d53f48242d8b93e0e727260b7db7876092bf467fc8219ed2e17",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/provenance_note.md",
+    "sha256": "2127cb65b8b8c84bdee3dab4ac497bd58187310d9147a924d8f758a4b3d3e8a9",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/calibration.json",
+    "sha256": "244764a90f3b1e5a085a9a1ade21c312700e61680f27fe2bfb352d4f674d8860",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/upm_zero_calibration.json",
+    "sha256": "251c001a0e4dc0e0f6e717afd375ae9b8b69337c3cbc12e48eb7861e598ce16f",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/design_freeze.json",
+    "sha256": "9762ce26e759294bb8b7856a405217a697a5e78b750ce327f7618497997f1cf0",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3o/baseline_repeat_freeze.json",
+    "sha256": "c886598829e2cc98e4a234fa86ea81c36d264679db188d2853ac0993abf87fd0",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "scripts/run_p3o_budget.py",
+    "sha256": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "scripts/run_p3o_upm_zero.py",
+    "sha256": "0fa78b920b463be1a1f9dc36e2883a1f2d8adb4f0c19ba95028be4fb004de289",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "scripts/run_p3n_query_cost.py",
+    "sha256": "062a3f5dcb4f1a427010a0eea6c7afbd05fabf048903d0cfafc63090b95cf5eb",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "scripts/run_p3m_stability.py",
+    "sha256": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "src/contextsurvival_snn/evaluation/provenance_queries.py",
+    "sha256": "76ca9c516f9d9aa67003a644b48760180b963fee716e6d00666552d25299e2f7",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "data/p3m/ssc_train.h5",
+    "sha256": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3o/evaluation_freeze.json",
+    "path": "data/p3m/ssc_valid.h5",
+    "sha256": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210",
+    "status": "external_dataset_excluded"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "scripts/run_p3q_pure_pairs.py",
+    "sha256": "1b3b1f811be83d3e147c58000907b6b67f525d51a51d9d21efc84613beb659da",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "experiments/p3q/protocol.md",
+    "sha256": "193133adaa6aabf9b6de49cb57614e7d3a7c5d146a68d4cba4bcd756f0ee186b",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "scripts/run_p3o_budget.py",
+    "sha256": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "scripts/run_p3f_snn.py",
+    "sha256": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "scripts/run_p3m_stability.py",
+    "sha256": "ace233c5e0f934d328b2d1b93552bf0fbfa5cb843ffec7fab67fcb94134b4e9e",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3q/freeze.json",
+    "path": "scripts/run_p3n_query_cost.py",
+    "sha256": "062a3f5dcb4f1a427010a0eea6c7afbd05fabf048903d0cfafc63090b95cf5eb",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3r/freeze.json",
+    "path": "scripts/run_p3r_delay_resources.py",
+    "sha256": "9ed690e182bd300c5062b71c2c470185ad2b312d106ee681e78dc348af941f72",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3r/freeze.json",
+    "path": "experiments/p3r/protocol.md",
+    "sha256": "be84e093905bd25115847a997e988338ee93b9e18dc26b19631ff279c1546b2c",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3r/freeze.json",
+    "path": "scripts/run_p3q_pure_pairs.py",
+    "sha256": "1b3b1f811be83d3e147c58000907b6b67f525d51a51d9d21efc84613beb659da",
+    "status": "current_match"
+  },
+  {
+    "manifest": "experiments/p3r/freeze.json",
+    "path": "experiments/p3m/inventory.json",
+    "sha256": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "status": "current_match"
+  }
+]

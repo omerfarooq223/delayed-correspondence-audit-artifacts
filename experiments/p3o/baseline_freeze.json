@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "experiments/p3o/protocol.md": "b1fea12ae9882d53f48242d8b93e0e727260b7db7876092bf467fc8219ed2e17",
+    "scripts/run_p3o_upm_zero.py": "097dd545fd492e3ba496982adb9dad2a93fc42dc20d2ed988c7897d81bc4332a",
+    "scripts/run_p3o_budget.py": "d1fd28c88d601df6895544a8e3e236163d1262f64240e7f3f91017431cf81a58",
+    "experiments/p3o/calibration.json": "244764a90f3b1e5a085a9a1ade21c312700e61680f27fe2bfb352d4f674d8860",
+    "experiments/p3m/inventory.json": "59203b0973cfd30cb9afebe270a2215e293af1ac1b748258b62a4d4696f71267",
+    "data/p3m/ssc_train.h5": "17b19f243bab317b978de9cfeefb635dac5197b991ce8b5ab8d48899ff24926f",
+    "data/p3m/ssc_valid.h5": "6365c36ff8c680c4b0caf27ca52faa59e14359db5810b528f40dd80e2bcb9210"
+  }
+}

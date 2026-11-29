@@ -1,0 +1,23 @@
+{
+  "source": {
+    "count": 384,
+    "positive": 182
+  },
+  "calibration": {
+    "count": 735,
+    "positive": 351
+  },
+  "evaluation_inventory": {
+    "count": 1381,
+    "positive": 681
+  },
+  "classes": [
+    0,
+    1
+  ],
+  "ssc_class_names": [
+    "zero",
+    "one"
+  ],
+  "class_name_source": "extra/keys in checksum-verified official ssc_train.h5"
+}

@@ -1,0 +1,953 @@
+{
+  "adaptive": {
+    "random_minus_adaptive": {
+      "means": [
+        0.08145961267313527,
+        0.09359571370818776,
+        0.056676470618405576,
+        0.08418486790638839
+      ],
+      "mean": 0.07897916622652926,
+      "interval": [
+        0.05391541243561873,
+        0.10404292001743978
+      ]
+    },
+    "transplant_minus_adaptive": {
+      "means": [
+        0.0006228383600613285,
+        0.0,
+        0.0,
+        -0.004757945561995713
+      ],
+      "mean": -0.0010337768004835962,
+      "interval": [
+        -0.005011961521498548,
+        0.0029444079205313556
+      ]
+    },
+    "adaptive_loss": {
+      "means": [
+        0.29055573217569663,
+        0.4360108745304913,
+        0.38634891756137707,
+        0.3790205047481234
+      ],
+      "mean": 0.3729840072539221,
+      "interval": [
+        0.27671011173147597,
+        0.46925790277636825
+      ]
+    }
+  },
+  "sensitivity": {
+    "exact_random_minus_variance": {
+      "speaker_values": [
+        0.037839004328450276,
+        0.047852814029610224
+      ],
+      "mean": 0.04284590917903025,
+      "all_four": 0.03743668787050128
+    },
+    "upm_random_minus_variance": {
+      "speaker_values": [
+        0.08083677431307396,
+        0.08894281346838412
+      ],
+      "mean": 0.08488979389072904,
+      "all_four": 0.08001294302701285
+    },
+    "exact_minus_upm_random": {
+      "speaker_values": [
+        0.08445229248620456,
+        0.08348301456234108
+      ],
+      "mean": 0.08396765352427282,
+      "all_four": 0.08178913399205166
+    },
+    "exact_minus_upm_variance": {
+      "speaker_values": [
+        0.12745006247082824,
+        0.12457301400111498
+      ],
+      "mean": 0.1260115382359716,
+      "all_four": 0.12436538914856324
+    },
+    "schedule_interaction_exact_minus_upm": {
+      "speaker_values": [
+        -0.04299776998462368,
+        -0.041089999438773894
+      ],
+      "mean": -0.04204388471169879,
+      "all_four": -0.042576255156511575
+    }
+  },
+  "rows": [
+    {
+      "speaker": 2,
+      "seed": 31101,
+      "losses": {
+        "random": 0.29193549132284347,
+        "variance": 0.23394432368390405
+      },
+      "schedules": {
+        "random": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "variance": [
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.05799116763893941,
+      "transplant_minus_adaptive": -0.00033337360328328236,
+      "overlap_tags": 6,
+      "total_tags": 8
+    },
+    {
+      "speaker": 2,
+      "seed": 31102,
+      "losses": {
+        "random": 0.3619286067471261,
+        "variance": 0.2552059668284621
+      },
+      "schedules": {
+        "random": [
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            7,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            5
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.10672263991866404,
+      "transplant_minus_adaptive": 0.0001172498050878712,
+      "overlap_tags": 7,
+      "total_tags": 8
+    },
+    {
+      "speaker": 2,
+      "seed": 31103,
+      "losses": {
+        "random": 0.4042747347256994,
+        "variance": 0.37104097076397946
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            6,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.03323376396171995,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 8,
+      "total_tags": 8
+    },
+    {
+      "speaker": 2,
+      "seed": 31104,
+      "losses": {
+        "random": 0.35424852415277375,
+        "variance": 0.2791090671678046
+      },
+      "schedules": {
+        "random": [
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            6
+          ]
+        ],
+        "variance": [
+          [
+            7,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.07513945698496916,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 8,
+      "total_tags": 8
+    },
+    {
+      "speaker": 2,
+      "seed": 31105,
+      "losses": {
+        "random": 0.41094314552635897,
+        "variance": 0.3161440295204309
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "variance": [
+          [
+            5,
+            7
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.09479911600592805,
+      "transplant_minus_adaptive": -0.0005047674533297797,
+      "overlap_tags": 6,
+      "total_tags": 8
+    },
+    {
+      "speaker": 2,
+      "seed": 31106,
+      "losses": {
+        "random": 0.4087615666181898,
+        "variance": 0.2878900350895988
+      },
+      "schedules": {
+        "random": [
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "variance": [
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            2,
+            6
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.12087153152859098,
+      "transplant_minus_adaptive": 0.004457921411893162,
+      "overlap_tags": 6,
+      "total_tags": 8
+    },
+    {
+      "speaker": 3,
+      "seed": 31101,
+      "losses": {
+        "random": 0.6863870401900378,
+        "variance": 0.523877420251768
+      },
+      "schedules": {
+        "random": [
+          [
+            1,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.16250961993826984,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 3,
+      "seed": 31102,
+      "losses": {
+        "random": 0.5529076720429289,
+        "variance": 0.459175904053318
+      },
+      "schedules": {
+        "random": [
+          [
+            5,
+            1
+          ]
+        ],
+        "variance": [
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.09373176798961091,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 3,
+      "seed": 31103,
+      "losses": {
+        "random": 0.49572871731384943,
+        "variance": 0.4535743813567737
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            0
+          ]
+        ],
+        "variance": [
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.04215433595707574,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 3,
+      "seed": 31104,
+      "losses": {
+        "random": 0.47112378648653835,
+        "variance": 0.3854816631795518
+      },
+      "schedules": {
+        "random": [
+          [
+            7,
+            2
+          ]
+        ],
+        "variance": [
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.08564212330698656,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 3,
+      "seed": 31105,
+      "losses": {
+        "random": 0.4393820445075449,
+        "variance": 0.36237521445610904
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            6
+          ]
+        ],
+        "variance": [
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.07700683005143588,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 3,
+      "seed": 31106,
+      "losses": {
+        "random": 0.5321102688911751,
+        "variance": 0.4315806638854275
+      },
+      "schedules": {
+        "random": [
+          [
+            4,
+            5
+          ]
+        ],
+        "variance": [
+          [
+            2,
+            7
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.10052960500574759,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 6,
+      "seed": 31101,
+      "losses": {
+        "random": 0.3031452686564151,
+        "variance": 0.2769655732257363
+      },
+      "schedules": {
+        "random": [
+          [
+            1,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            6,
+            1
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.02617969543067883,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 6,
+      "seed": 31102,
+      "losses": {
+        "random": 0.46433294051698837,
+        "variance": 0.4560450858776827
+      },
+      "schedules": {
+        "random": [
+          [
+            5,
+            1
+          ]
+        ],
+        "variance": [
+          [
+            3,
+            7
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.008287854639305647,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 6,
+      "seed": 31103,
+      "losses": {
+        "random": 0.45833942952521817,
+        "variance": 0.31312708327543404
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            0
+          ]
+        ],
+        "variance": [
+          [
+            6,
+            3
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.14521234624978413,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 6,
+      "seed": 31104,
+      "losses": {
+        "random": 0.48501727213576756,
+        "variance": 0.4433991368331315
+      },
+      "schedules": {
+        "random": [
+          [
+            7,
+            2
+          ]
+        ],
+        "variance": [
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.04161813530263608,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 6,
+      "seed": 31105,
+      "losses": {
+        "random": 0.5383074446943434,
+        "variance": 0.5246116384461845
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            6
+          ]
+        ],
+        "variance": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.013695806248158915,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 6,
+      "seed": 31106,
+      "losses": {
+        "random": 0.4090099735499636,
+        "variance": 0.30394498771009376
+      },
+      "schedules": {
+        "random": [
+          [
+            4,
+            5
+          ]
+        ],
+        "variance": [
+          [
+            0,
+            7
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.10506498583986984,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 2,
+      "total_tags": 2
+    },
+    {
+      "speaker": 7,
+      "seed": 31101,
+      "losses": {
+        "random": 0.32257558541090053,
+        "variance": 0.26933227637176754
+      },
+      "schedules": {
+        "random": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "variance": [
+          [
+            2,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.05324330903913299,
+      "transplant_minus_adaptive": -0.0008231290605359987,
+      "overlap_tags": 5,
+      "total_tags": 6
+    },
+    {
+      "speaker": 7,
+      "seed": 31102,
+      "losses": {
+        "random": 0.430460244097449,
+        "variance": 0.34218816962688375
+      },
+      "schedules": {
+        "random": [
+          [
+            5,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "variance": [
+          [
+            7,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.08827207447056523,
+      "transplant_minus_adaptive": -0.0015005688205259604,
+      "overlap_tags": 5,
+      "total_tags": 6
+    },
+    {
+      "speaker": 7,
+      "seed": 31103,
+      "losses": {
+        "random": 0.5118615410127408,
+        "variance": 0.47953549807450835
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.03232604293823249,
+      "transplant_minus_adaptive": -0.02622397549091232,
+      "overlap_tags": 4,
+      "total_tags": 6
+    },
+    {
+      "speaker": 7,
+      "seed": 31104,
+      "losses": {
+        "random": 0.6107345882672303,
+        "variance": 0.4144316253395775
+      },
+      "schedules": {
+        "random": [
+          [
+            7,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.19630296292765276,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 6,
+      "total_tags": 6
+    },
+    {
+      "speaker": 7,
+      "seed": 31105,
+      "losses": {
+        "random": 0.42605059152269426,
+        "variance": 0.35238629102545166
+      },
+      "schedules": {
+        "random": [
+          [
+            3,
+            6
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ],
+        "variance": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.0736643004972426,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 6,
+      "total_tags": 6
+    },
+    {
+      "speaker": 7,
+      "seed": 31106,
+      "losses": {
+        "random": 0.4775496856160559,
+        "variance": 0.41624916805055157
+      },
+      "schedules": {
+        "random": [
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "variance": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      },
+      "random_minus_adaptive": 0.06130051756550431,
+      "transplant_minus_adaptive": 0.0,
+      "overlap_tags": 6,
+      "total_tags": 6
+    }
+  ],
+  "overlap": 97,
+  "total_tags": 108
+}

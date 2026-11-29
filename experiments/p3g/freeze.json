@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-05T21:54:41.657136+00:00",
+  "sha256": {
+    "experiments/p3g/protocol.md": "9695cb5ef590ce758098f6660df41f39483bbe045cf0f4173aea1d3288653f71",
+    "scripts/run_p3g_mixed_control.py": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "experiments/p3f/evaluation.json": "e0f05c4e4d7ce6b12e1400b3bb93b907f5d75faed635ced6c2a6d212ece7e986",
+    "experiments/p3f/evaluation_freeze.json": "146b4f70a086cd3e915813c508ba8867c2b5489484045ee24c58a998a563930c"
+  }
+}

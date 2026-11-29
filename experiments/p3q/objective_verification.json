@@ -1,0 +1,8 @@
+{
+  "mixed_pair_gradient_zero": true,
+  "equal_pair_gradient_nonzero": true,
+  "fixed_denominator_matches": true,
+  "mixed_assignment_permutation_invariant": true,
+  "all_mixed_data_gradient_zero": true,
+  "all_equal_matches_exact": true
+}

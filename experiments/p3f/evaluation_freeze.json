@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-05T21:41:28.216488+00:00",
+  "rate": 1.0,
+  "validation_ids": [
+    8,
+    9
+  ],
+  "runtime": {
+    "python": "3.12.13",
+    "torch": "2.15.0",
+    "numpy": "2.5.4",
+    "h5py": "3.15.1",
+    "machine": "arm64"
+  },
+  "sha256": {
+    "experiments/p3f/design.md": "a002e7666cbea5349b452f5b0b1ffbd0d4776f9f3aba3d5e8e1ca5391a9e382a",
+    "experiments/p3f/development.json": "b7e12e24cc64f399d1d6881d106ff85610c0ede0272b3576c5cecd1733de45a5",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "experiments/p3/data_provenance.json": "b5a08132b63d3bcf579e71e40746399695424c7b3bd7a270aacb3580f5aaad93"
+  }
+}

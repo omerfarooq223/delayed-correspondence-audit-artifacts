@@ -1,0 +1,8 @@
+{
+  "frozen_at_utc": "2026-11-05T19:53:19.058106+00:00",
+  "sha256": {
+    "docs/p3/study_a_execution_spec.md": "7c19e6a0b18cf5cff69bf844df366d36b10b644720e06e8438e97fa3579c21c5",
+    "docs/p3b_controlled_factorial_protocol.md": "bf7af7e15c17d379ee950b45c24338cac566d9b6e44778ef5622fd36f1a5c2fd",
+    "scripts/run_p3b_factorial.py": "98d4d9ef27416cdd9fe7c16ebb71c9c6a80913121060b90307d502baee34eba2"
+  }
+}

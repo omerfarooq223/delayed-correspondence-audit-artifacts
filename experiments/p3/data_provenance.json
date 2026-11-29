@@ -1,0 +1,10 @@
+{
+  "official_url": "https://zenkelab.org/datasets/shd/shd_train.h5.gz",
+  "license": "CC BY 4.0",
+  "published_md5": "d47c9825dee33347913e8ce0f2be08b0",
+  "archive_size": 130839480,
+  "archive_sha256": "e95bdc00c03c36537ff587d85d14efeee14a01b3846e14a70defc7e8a14e387c",
+  "extracted_sha256": "2bddb4bd46732f09982b7d1631b7c29c19853c73d3d240e3eb32bba909bdd6c1",
+  "test_downloaded": false,
+  "downloader_note": "Initial single-connection download cancelled for slow transfer; 12 verified byte ranges were assembled and MD5 checked before extraction. scripts/p3_download_shd.py preserves that method."
+}

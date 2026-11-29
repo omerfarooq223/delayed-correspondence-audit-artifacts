@@ -1,0 +1,8 @@
+{
+  "sha256": {
+    "experiments/p3l/protocol.md": "153bdfc80db3f02c4b1468cbff0e30e1f4d01da7839f71403d8197a260d674e7",
+    "scripts/run_p3l_stability.py": "ea09e08907c0165574376c66dcadac9f0370d34a99d990b3b55f9c9ed6eaffad",
+    "scripts/run_p3f_snn.py": "61003cb761f167f448d24b303a39cbfb8bfd799801bb89f125c66f46e73a3cf8",
+    "scripts/run_p3g_mixed_control.py": "5e5f05978458a10a33116b51730f2532b52c3a9465535179a1964b20722a96ac"
+  }
+}
