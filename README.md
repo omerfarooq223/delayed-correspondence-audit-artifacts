@@ -1,6 +1,6 @@
-# Delayed Correspondence Audit
+# Delayed Correspondence Audit — Research Artifacts
 
-Code, protocols and recorded outcomes for:
+Code, protocols and recorded outcomes associated with:
 
 **When Does Delayed Label Correspondence Matter? A Methodological Audit of Spike-Based Online Learning**
 
@@ -30,21 +30,20 @@ uv run --locked --with h5py==3.16.0 python scripts/verify_release.py
 uv run --locked --with h5py==3.16.0 pytest -q
 ```
 
-The evidence check uses recorded predictions, recomputes reported comparisons in a temporary directory, validates frozen-source snapshots and checks the manuscript's references. It does not download data or train models. CPU timing and memory measurements are descriptive, machine-specific outcomes.
+The evidence check uses recorded predictions, recomputes reported comparisons in a temporary directory, validates frozen-source snapshots. It does not download data or train models. The manuscript is not included. An optional `--manuscript` argument checks an external private TeX file without copying it here. CPU timing and memory measurements are descriptive, machine-specific outcomes.
 
 ## Reproduce model updates
 
-`paper/p3q_equal_pair_ablation.ipynb` is self-contained and includes the selected drivers, protocols and recording inventory. Run it in order with Internet enabled. A CPU session is sufficient; a GPU is unnecessary. It runs the equal-label-only comparison and the separately frozen delay/resource check. The notebook embeds its own source snapshot; results are written beneath its execution directory.
+`notebooks/reproduce_online_learning_audits.ipynb` is self-contained and includes the selected drivers, protocols and recording inventory. Run it in order with Internet enabled. A CPU session is sufficient; a GPU is unnecessary. It runs the equal-label-only comparison and the separately frozen delay/resource check. The notebook embeds its own source snapshot; results are written beneath its execution directory.
 
 The raw SSC archives require about 1.35 GB of downloads and about 4.1 GB of storage including extraction. Source training and online replay are actual model updates; future losses are measured before their feedback arrives. All four ablation controls are rerun in the same environment. Do not retune on the consumed confirmation cohorts or describe a rerun as fresh independent evidence.
 
 The original standalone drivers remain in `scripts/`. Historical freezes refer to exact original file versions: `provenance/freeze_path_audit.json` distinguishes current matches, archived source matches, alternate-path snapshots and externally downloaded data. An archived snapshot is not a silent replacement for a current driver. The P3O baseline path conflict is documented in `experiments/p3o/provenance_note.md`.
 
-## Manuscript and evidence map
+## Experiment and evidence map
 
 | Paper component | Source and evidence |
 | --- | --- |
-| Current self-contained LaTeX manuscript | `paper/nice2027_revised_after_review.tex` |
 | Historical P1A/P1B and failed P2A/P2C screens | `src/contextsurvival_snn/evaluation/pivot_p*.py`, `outputs/pivot_p*/`, `docs/pivot_p*.md` |
 | Factorial study and conditioned diagnostics | `experiments/p3b/`, `experiments/p3c/` |
 | Teaching-law replication and step-size sensitivity | `experiments/p3d/`, `experiments/p3k/` |
@@ -60,4 +59,4 @@ Historical README files and decisions describe their original stage, not the pre
 
 Raw SHD/SSC data are not redistributed. Download scripts use official Zenke Lab endpoints and record checksums and dataset attribution; see `experiments/p3/data_provenance.json` and `experiments/p3m/data_provenance.json`. Recording IDs, grouping rules, class counts and evaluated prediction outputs accompany the relevant studies. Code availability is distinct from a dataset license or a guarantee of generalization.
 
-This release is initially private for owner review. A manuscript URL should identify the public release/tag once the owner enables public access. No paper submission or author outreach is performed by this repository.
+This public repository contains code, protocols and recorded evidence, not the manuscript. It is intended as a persistent reproducibility resource. The full research archive remains private. No paper submission or outreach has been performed. Release v1.1.0 supersedes the withdrawn v1.0.0 artifact tag after manuscript removal. Original experiment protocols and outcomes are unchanged.

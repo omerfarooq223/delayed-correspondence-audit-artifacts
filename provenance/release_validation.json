@@ -7,5 +7,8 @@
   "secret_pattern_scan_passed": true,
   "raw_data_and_checkpoints_excluded": true,
   "original_history_rewritten": false,
-  "release_contains_original_full_git_history": false
+  "release_contains_original_full_git_history": false,
+  "manuscript_excluded": true,
+  "artifact_history_rewritten_for_manuscript_withdrawal": true,
+  "original_research_history_rewritten": false
 }

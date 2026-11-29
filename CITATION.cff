@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this research artifact when using its code or recorded evidence."
 title: "Delayed Correspondence Audit: Code and Experimental Evidence"
 type: software
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-11-30
 repository-code: "https://github.com/omerfarooq223/delayed-correspondence-audit-artifacts"
 authors:

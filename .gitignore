@@ -32,3 +32,11 @@ __pycache__/
 !/outputs/pivot_p1b/
 !/outputs/pivot_p2a/
 !/outputs/pivot_p2c/
+
+# Keep manuscript sources and office documents out of this artifact repository.
+*.tex
+*.docx
+/paper/
+/manuscript/
+*.odt
+*.pages
