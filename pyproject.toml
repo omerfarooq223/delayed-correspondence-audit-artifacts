@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "contextsurvival-snn"
+version = "0.1.0"
+description = "Reproducible research scaffold for Context-Survival Eligibility"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy>=2,<3", "torch>=2.6,<3"]
+
+[project.scripts]
+cse-environment = "contextsurvival_snn.environment:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1", "build>=1.2,<2"]
+r6b = [
+    "scikit-learn==1.7.2",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/contextsurvival_snn"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+# Apple's official PyTorch wheel supports CPU and MPS. Use its first-party host
+# explicitly on macOS; other platforms retain the standard PyPI distribution.
+[tool.uv.sources]
+torch = [{ index = "pytorch-macos", marker = "sys_platform == 'darwin'" }]
+
+[[tool.uv.index]]
+name = "pytorch-macos"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
